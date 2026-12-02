@@ -10,3 +10,5 @@ overrides:
   undici: ^7.29.0
   # GHSA-rgj7-g3m4-5g8c (transitive via miniflare, which pins sharp 0.35.2)
   sharp: ^0.35.4
+  # GHSA-37g9-w4hg-h9qr (transitive via miniflare, which pins an older ws)
+  ws: ^8.23.0
